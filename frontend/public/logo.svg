@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420" width="100%" height="100%">
+  <!-- HAPPY HOME RENTAL - Official Real Estate Logo -->
+  <g id="buildings">
+    <!-- LEFT BUILDING -->
+    <!-- Left face (solid dark charcoal) -->
+    <polygon points="120,185 120,115 152,94 152,185" fill="#383838" />
+    <!-- Right face (white with charcoal border) -->
+    <polygon points="152,94 174,115 174,165 152,165" fill="#ffffff" stroke="#383838" stroke-width="7" stroke-linejoin="round" />
+
+    <!-- CENTER TALL BUILDING -->
+    <!-- Left face (solid dark charcoal) -->
+    <polygon points="178,190 178,74 210,54 210,185" fill="#383838" />
+    <!-- Right face (white with charcoal border) -->
+    <polygon points="210,54 240,74 240,165 210,165" fill="#ffffff" stroke="#383838" stroke-width="8" stroke-linejoin="round" />
+
+    <!-- RIGHT BUILDING -->
+    <!-- Left face (solid dark charcoal) -->
+    <polygon points="245,190 245,115 272,94 272,185" fill="#383838" />
+    <!-- Right face (white with charcoal border) -->
+    <polygon points="272,94 295,115 295,185 272,185" fill="#ffffff" stroke="#383838" stroke-width="7" stroke-linejoin="round" />
+  </g>
+
+  <!-- FOREGROUND RESIDENTIAL ROOFTOPS & GABLES -->
+  <g id="houses">
+    <!-- LEFT HOUSE -->
+    <!-- Gable background fill (white) -->
+    <polygon points="63,260 128,206 182,252 63,252" fill="#ffffff" />
+    <!-- Blue roof frame -->
+    <polyline points="63,260 128,206 175,245" fill="none" stroke="#1f3d8a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- 4-Pane Window Left -->
+    <rect x="115" y="226" width="9.5" height="9.5" fill="#1f3d8a" />
+    <rect x="127" y="226" width="9.5" height="9.5" fill="#1f3d8a" />
+    <rect x="115" y="238" width="9.5" height="9.5" fill="#1f3d8a" />
+    <rect x="127" y="238" width="9.5" height="9.5" fill="#1f3d8a" />
+
+    <!-- RIGHT HOUSE -->
+    <!-- Gable background fill (white) -->
+    <polygon points="230,252 284,206 350,260 230,252" fill="#ffffff" />
+    <!-- Blue roof frame -->
+    <polyline points="237,245 284,206 350,260" fill="none" stroke="#1f3d8a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- 4-Pane Window Right -->
+    <rect x="274" y="226" width="9.5" height="9.5" fill="#1f3d8a" />
+    <rect x="286" y="226" width="9.5" height="9.5" fill="#1f3d8a" />
+    <rect x="274" y="238" width="9.5" height="9.5" fill="#1f3d8a" />
+    <rect x="286" y="238" width="9.5" height="9.5" fill="#1f3d8a" />
+
+    <!-- CENTER RAISED DIAMOND GABLE -->
+    <!-- Master Roof Chevron (Solid Royal Blue) -->
+    <polygon points="206,145 264,196 206,252 148,196" fill="#1f3d8a" />
+    <!-- Inner White Diamond Gable -->
+    <polygon points="206,164 246,200 206,238 166,200" fill="#ffffff" />
+    <!-- Center 4-Pane Window -->
+    <rect x="195" y="184" width="9.5" height="9.5" fill="#1f3d8a" />
+    <rect x="207" y="184" width="9.5" height="9.5" fill="#1f3d8a" />
+    <rect x="195" y="196" width="9.5" height="9.5" fill="#1f3d8a" />
+    <rect x="207" y="196" width="9.5" height="9.5" fill="#1f3d8a" />
+  </g>
+
+  <!-- BASE DYNAMIC FOUNDATION SWOOSHES -->
+  <g id="swooshes">
+    <!-- Royal Blue Upper Swoosh -->
+    <path d="M40,296 C90,260 240,252 355,268 C270,260 120,266 50,315 Z" fill="#1f3d8a" />
+    
+    <!-- Dark Charcoal Lower Sweeping Road Arc -->
+    <path d="M52,318 C46,310 46,295 56,285 C70,272 120,262 210,263 C310,264 400,285 455,306 C365,280 260,269 160,274 C100,278 68,298 84,332 C92,348 80,358 60,344 C45,333 48,324 52,318 Z" fill="#383838" />
+  </g>
+</svg>
